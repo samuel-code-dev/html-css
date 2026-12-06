@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de formulário 2</title>
+    <style>
+        input{
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teste de formulário</h1>
+    <form action="cadastro.html" method="post" autocomplete="on">
+        <p>
+            <label for="users">Usuário:</label>
+            <input type="text" name="usuarios" id="users" required maxlength="6" size="10" placeholder="Nome Usuário" autocomplete="name">
+        </p>
+        <p>
+            <label for="passwor">Senha:</label>
+            <input type="password" name="pass" id="passwor" required minlength="8" maxlength="12" size="8" placeholder="Senha" autocomplete="current-password">
+        </p>
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar Histórico">
+        </p>
+    </form>
+</body>
+</html>
